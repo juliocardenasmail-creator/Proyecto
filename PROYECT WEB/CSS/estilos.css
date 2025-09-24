@@ -1,0 +1,270 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat2", Arial, sans-serif;
+  background: url("/imagenes/Soldador.jpg") center center / cover no-repeat;
+  color: #fff;
+}
+
+/*---------------------------------------HEADER----------------------------------*/
+/*________Navbar________*/
+header {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgba(223, 226, 226, 0.99); /* color blanco */
+  padding: 5px;
+}
+
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center; /* centra los items */
+  gap: 50px; /* espacio entre cada texto */
+}
+
+header nav ul li {
+  padding: 12px;
+  border-radius: 10px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  font-family: "Montserrat";
+  margin: 5px 0px;
+  color: black; /* texto negro */
+  font-weight: bold;
+  font-size: 18px;
+}
+
+header nav ul li .btn {
+  background: rgba(34, 41, 58, 0.812);
+  border-radius: 15px;
+  padding: 10px 15px;
+  border: 1px solid rgb(131, 150, 155);
+  color: #fff3;
+}
+
+
+header nav ul li .btn:hover{
+  animation: parpadear 2s  infinite alternate backwards;
+}
+
+@keyframes parpadear {
+  0% {
+    border: 1px solid rgba(36, 28, 28, 0.2);
+    color: #fff3;
+    text-shadow: none;
+    box-shadow: none;
+  }
+  
+  25%{
+    border-color: #48e;
+    color: rgb(111, 168, 255);
+    box-shadow: 0px 0px 6px #48e3, 0px 0px 16px #48e3;
+    text-shadow: 0px 0px 9px #48ee, 0px 0px 3px rgba(159, 197, 255,0.454);
+    animation: parpadear 3s  infinite alternate backwards;
+  }
+  30% {
+    border: 1px solid rgba(36, 28, 28, 0.2);
+    color: #fff3;
+    text-shadow: none;
+    box-shadow: none;
+  }
+  
+  35%{
+    color: rgb(111, 168, 255);
+    text-shadow: 0px 0px 9px #48ee, 0px 0px 3px rgba(159, 197, 255,0.454);
+    animation: parpadear 3s  infinite alternate backwards;
+  }
+  40% {
+    border: 1px solid rgba(36, 28, 28, 0.2);
+    color: #fff3;
+    text-shadow: none;
+    box-shadow: none;
+  }
+  
+  60%{
+    color: rgb(111, 168, 255);
+    box-shadow: 0px 0px 6px #48e3, 0px 0px 16px #48e3;
+    animation: parpadear 3s  infinite alternate backwards;
+  }
+  72% {
+    border: 1px solid rgba(36, 28, 28, 0.2);
+    color: #fff3;
+    text-shadow: none;
+    box-shadow: none;
+  }
+  
+  100%{
+    color: rgb(111, 168, 255);
+    text-shadow: 0px 0px 9px #48ee, 0px 0px 3px rgba(159, 197, 255,0.454);
+    animation: parpadear 3s  infinite alternate backwards;
+  }
+}
+/*________FIN Navbar________*/
+
+/*---------------------------------------FINHEADER----------------------------------*/
+
+/*----------------------------------------MAIN------------------------------------*/
+
+.mainboddy {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  background: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5));
+}
+
+/* Hero (imagen principal) */
+.hero {
+  position: relative;
+  width: 700px;
+  margin: auto;
+}
+
+.hero .content {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero .content {
+  position: relative;
+  max-width: 600px;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.hero h3 {
+  font-size: 20px;
+  color: #ddd;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+.hero .btn {
+  background: #d4a017;
+  padding: 12px 25px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/*-------------------------------FOOTER-----------------------------------*/
+.footer {
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+
+
+/* 📱 Ajustes responsive */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 0 80px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  header nav ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero {
+    padding: 0 40px;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero .content {
+    max-width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  header nav ul {
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 0 20px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero h3 {
+    font-size: 16px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+/* Botón hamburguesa oculto en PC */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: black;
+}
+
+/* Móvil */
+@media (max-width: 768px) {
+  header nav ul {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  header nav ul.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    text-align: right;
+    margin: 10px;
+  }
+}

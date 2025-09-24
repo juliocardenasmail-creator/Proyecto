@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIERROS UTP</title>
+  <link rel="stylesheet" href="CSS/estilos.css">
+  <link rel="stylesheet" href="/CSS/fonts.css">
+  <link rel="icon" href="/imagenes/iconos/soldador-icon.png">
+</head>
+
+<body>
+  <!-- Barra de navegación -->
+  <header>
+    <nav>
+      <div class="menu-toggle">☰</div>
+      <ul>
+        <li><a href="presentación.html">Quienes somos</a></li>
+        <li><a href="https://chat.whatsapp.com/LoCLTGPhxxOEXO0jVCKbv2" target="_blank">Contactarnos</a></li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a
+            href="https://www.google.com/maps/place/Universidad+Tecnol%C3%B3gica+Del+Per%C3%BA/@-14.0718405,-75.7389477,16z/data=!4m10!1m2!2m1!1sgoogle+maps+utp+ica!3m6!1s0x9110e3db5c16ca7d:0x14a969e069453071!8m2!3d-14.071554!4d-75.7362614!15sChNnb29nbGUgbWFwcyB1dHAgaWNhIgOIAQGSARdlZHVjYXRpb25hbF9pbnN0aXR1dGlvbqoBTgoNL2cvMTFma3l5ZDB2awoNL2cvMTFndzJya3JubhABMh8QASIbxtKceM7TWWUqZ2TvR5D2Ly41cCScmVmPxo5DMgsQAiIHdXRwIGljYeABAA!16s%2Fg%2F11gw2rkrnn?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank">Ubicacion</a></li>
+        <li><a href="Formulario.html" class="btn">Registrarse</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+
+  <!-- Sección principal con imagen -->
+  <div class="mainboddy"> <!--Contiene todo el cuerpo de contenido-->
+    <section class="hero"> <!--Seccion-->
+      <div class="content">
+        <h3>Especialistas en Estructuras Metálicas</h3>
+        <h1>Innovaciones <br> & Construcciones Metálicas de Alta Calidad</h1>
+        <p>En "Innovaciones Metálicas", nos dedicamos apasionadamente a la creación y construcción de estructuras
+          metálicas de alta calidad y precisión. </p>
+        <a href="#" class="btn">Contactarnos</a>
+      </div>
+    </section>
+    <section class="hero">
+      <div class="conten2"> <!--Por si futuro contenido aqui y ayuda al responsive (Flex-Wrap)-->
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="footer">
+      <p>2025-Derechos reservados para Construcciones Metalicas</p>
+    </div>
+  </footer>
+  <script>
+    const toggle = document.querySelector(".menu-toggle");
+    const menu = document.querySelector("nav ul");
+
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("active");
+    });
+  </script>
+</body>
+
+</html>
